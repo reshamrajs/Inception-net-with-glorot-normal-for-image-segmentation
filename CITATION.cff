@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "InceptionNet with Glorot initialisation for image segmentation"
+abstract: "InceptionNet encoder with Glorot initialisation and a decoder for image segmentation"
+authors:
+  - family-names: Shivwanshi
+    given-names: "Resham Raj"
+    affiliation: "School of Computer Science, UPES, Dehradun, India"
+repository-code: "https://github.com/reshamrajs/Inception-net-with-glorot-normal-for-image-segmentation"
+keywords:
+  - "deep-learning"
+  - "glorot-initialization"
+  - "image-segmentation"
+  - "inception"
